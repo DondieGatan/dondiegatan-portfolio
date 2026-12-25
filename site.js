@@ -154,7 +154,7 @@
     var slides = [].slice.call(wrap.querySelectorAll('.slide'));
     var dots = [].slice.call(wrap.querySelectorAll('.car-dot'));
     var cap = wrap.querySelector('.car-caption');
-    var capTitle = cap.querySelector('.cap-title'), capSub = cap.querySelector('.cap-sub');
+    var capTitle = cap.querySelector('.cap-title'), capSub = cap.querySelector('.cap-sub'), capState = cap.querySelector('.cap-state');
     var capDemo = cap.querySelector('.cap-demo'), capMore = cap.querySelector('.cap-more');
     var n = slides.length;
     var START = 1;                         // Mori Matcha in the centre to begin with
@@ -196,11 +196,13 @@
       var el = slides[idx];
       capTitle.textContent = el.getAttribute('data-title');
       capSub.textContent = el.getAttribute('data-sub');
-      if (el.getAttribute('data-paused')) {
+      var recorded = el.getAttribute('data-recorded');   // a project with a demo video but no public site
+      if (capState) capState.textContent = recorded ? 'Recorded demo' : 'Live project';
+      if (recorded || el.getAttribute('data-paused')) {
         capDemo.setAttribute('href', 'projects.html#' + el.getAttribute('data-id'));
         capDemo.removeAttribute('target');
         capDemo.textContent = 'Watch the demo ▶';
-        capDemo.setAttribute('aria-label', 'See the demo video of ' + el.getAttribute('data-title') + ' (live demo is paused)');
+        capDemo.setAttribute('aria-label', 'See the demo video of ' + el.getAttribute('data-title') + (recorded ? '' : ' (live demo is paused)'));
       } else {
         capDemo.setAttribute('href', el.getAttribute('data-live'));
         capDemo.setAttribute('target', '_blank');

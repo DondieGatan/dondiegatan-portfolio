@@ -9,7 +9,7 @@ https://dondiegatan.github.io/dondiegatan-portfolio/
 |---|---|
 | `index.html` | Home: a swipeable project carousel and the main stack |
 | `about.html` | Profile, experience, education, certifications and awards |
-| `projects.html` | Five projects with demo videos, source links and "how to try it" notes |
+| `projects.html` | Six projects with demo videos, source links and "how to try it" notes |
 | `skills.html` | Skills grouped by category |
 | `contact.html` | Email, GitHub, LinkedIn and the resume download |
 

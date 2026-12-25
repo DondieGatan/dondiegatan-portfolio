@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Projects — Dondie Godwin Gatan</title>
-<meta name="description" content="Five deployed projects by Dondie Godwin Gatan: Smart Resume Analyser, Mori Matcha, Floss Clinic, Library Management System and Expense Tracker.">
+<meta name="description" content="Six projects by Dondie Godwin Gatan: Smart Resume Analyser, Mori Matcha, Floss Clinic, Library Management System, Expense Tracker and Agent HQ.">
 <meta property="og:title" content="Projects — Dondie Godwin Gatan">
-<meta property="og:description" content="Five deployed projects by Dondie Godwin Gatan: Smart Resume Analyser, Mori Matcha, Floss Clinic, Library Management System and Expense Tracker.">
+<meta property="og:description" content="Six projects by Dondie Godwin Gatan: Smart Resume Analyser, Mori Matcha, Floss Clinic, Library Management System, Expense Tracker and Agent HQ.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dondiegatan.github.io/dondiegatan-portfolio/projects.html">
 <meta property="og:image" content="https://dondiegatan.github.io/dondiegatan-portfolio/assets/og-image.png?v=2">
@@ -14,7 +14,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Projects — Dondie Godwin Gatan">
-<meta name="twitter:description" content="Five deployed projects by Dondie Godwin Gatan: Smart Resume Analyser, Mori Matcha, Floss Clinic, Library Management System and Expense Tracker.">
+<meta name="twitter:description" content="Six projects by Dondie Godwin Gatan: Smart Resume Analyser, Mori Matcha, Floss Clinic, Library Management System, Expense Tracker and Agent HQ.">
 <meta name="twitter:image" content="https://dondiegatan.github.io/dondiegatan-portfolio/assets/og-image.png?v=2">
 <script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark')t=null;if(t)d.setAttribute('data-theme',t);d.setAttribute('data-theme-effective',t||(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'))})();</script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>">
@@ -63,11 +63,11 @@
     <div class="section-inner">
       <p class="eyebrow rise" style="--i:0">What I've Built</p>
       <h1 class="page-title rise" style="--i:1">Featured <span class="grad">Projects</span></h1>
-      <p class="page-lede rise" style="--i:2">Five deployed projects: AI-assisted tools, production web apps, and a mobile app, each with source code and a demo (live or recorded).</p>
+      <p class="page-lede rise" style="--i:2">Six projects: AI-assisted tools, production web apps, a mobile app and a multi-agent automation system, each with source code and a demo (live or recorded).</p>
       <div class="filters rise" style="--i:3" role="group" aria-label="Filter projects">
-        <button class="filter is-active" data-filter="all" aria-pressed="true">All<span>5</span></button>
-        <button class="filter" data-filter="ai" aria-pressed="false">AI &amp; ML<span>2</span></button>
-        <button class="filter" data-filter="web" aria-pressed="false">Web<span>5</span></button>
+        <button class="filter is-active" data-filter="all" aria-pressed="true">All<span>6</span></button>
+        <button class="filter" data-filter="ai" aria-pressed="false">AI &amp; ML<span>3</span></button>
+        <button class="filter" data-filter="web" aria-pressed="false">Web<span>6</span></button>
         <button class="filter" data-filter="mobile" aria-pressed="false">Mobile<span>1</span></button>
       </div>
     </div>
@@ -185,7 +185,7 @@
           <li>Native-text PDF export — real embedded text via direct PDF drawing, not a rasterised image, so builder output is actually machine-readable by real ATS software</li>
           <li>Auth system with email-based password reset (SendGrid), per-user history and rate-limited sign-in</li>
           <li>Analytics dashboard (score distribution, top skills, career-field breakdown) with CSV/JSON export for Power BI</li>
-          <li>Frosted monochrome light and dark themes, a keyboard skip link, visible focus rings and 140+ automated tests</li>
+          <li>Frosted monochrome light and dark themes, a keyboard skip link, visible focus rings and 150+ automated tests</li>
         </ul>
           </div>
         </details>
@@ -273,14 +273,14 @@
         </div>
 
             <ul class="project-features">
-          <li>Cart-based ordering flow with a built-in step-by-step guide, writing to a Postgres order log via Vercel serverless functions with rate limiting on submission</li>
+          <li>Cart-based ordering flow with 12 oz and 16 oz sizes and a built-in step-by-step guide, writing to a Postgres order log via Vercel serverless functions with rate limiting on submission</li>
           <li>Admin dashboard for managing order status, with CSV export and a recoverable trash bin for deleted orders</li>
           <li>Live Google Places reviews sync merged with a curated fallback list, capped and text-clamped to keep the section a tidy row of highlights</li>
           <li>Tri-state per-drink availability (available / unavailable / coming soon) managed from the admin panel, "New" badges for recently added drinks, plus Vercel Analytics</li>
           <li>Party Cart page for events — four packages, optional add-ons and booking notes, and an inquiry builder that validates the details (date, guest count, venue) and composes a ready-to-send Instagram message, copied or sent in one tap</li>
           <li>Digital loyalty card replacing the paper stamp card: nine stamps earn the tenth drink free. Customers open a private link on their phone and watch each new stamp animate onto the card; staff add stamps and give free drinks from the admin page. Built to resist cheating: the browser holds no balance to edit, stamps come only from staff for orders marked paid, an order can be stamped once (enforced by a database unique index, so racing requests award one), a free drink is claimed in one atomic SQL statement, every change is an append-only ledger entry (a deleted entry is hidden but never erased), and the link is a 128-bit secret stored only as a hash and kept in the URL fragment so it never reaches the server logs or analytics. Each card has a valid-until date that customers see, with an expires-soon warning and a server-enforced block on stamps once it has passed; staff can edit, delete and restore cards and filter the list by expiring or expired. 66 automated tests run against an in-memory Postgres</li>
           <li>Full SEO/PWA setup — meta tags, JSON-LD kept in sync with the live opening hours, per-page share previews, installable manifest</li>
-          <li>"Ask Mori" customer-service assistant: answers questions about drinks, prices, sweetness and milk options, live open or closed status, ordering, payment, party carts and the loyalty card from the site's own data and live availability, and never takes orders itself. Gemini writes the replies on the live site (with a second model as a fallback), and if both fail or no key is set, answers come from keyword rules over the same data, so it always responds</li>
+          <li>"Ask Mori" customer-service assistant: understands typos, recommends drinks, and answers questions about prices, sizes, sweetness and milk options, live open or closed status, ordering, payment, party carts and the loyalty card from the site's own data and live availability, and never takes orders itself. Gemini writes the replies on the live site (with a second model as a fallback), and if both fail or no key is set, answers come from keyword rules over the same data, so it always responds</li>
           <li>Voice both ways using the browser's Web Speech API: a Listen button and an optional voice-replies switch read answers aloud, and a microphone button sends a spoken question automatically. Guarded input (500-character cap, 10-turn history, per-client rate limit) and replies stripped of markdown, links and emoji for clean speech</li>
         </ul>
           </div>
@@ -340,7 +340,7 @@
           assistant that can book, move or cancel a patient's own appointments — but only proposes,
           so nothing changes until the patient presses Confirm. Redesigned end to end with a
           responsive light and dark interface. Deployed live on Vercel (frontend and API) with
-          Postgres on Neon, with 605 tests (446 backend, 159 frontend) and a CI pipeline running
+          Postgres on Neon, with 600+ tests across the backend and frontend and a CI pipeline running
           both suites on every push.
         </p>
 
@@ -394,7 +394,7 @@
           <li>Guardrails enforced in code, not just the prompt: security probes, instruction-extraction attempts and requests for other people's data get a fixed reply without reaching the model, and an output guard cuts off any reply that would leak a key, token, database URL or the prompt</li>
           <li>An auto-regenerating "Dentist &amp; Department Directory" document, chunked one entity at a time so retrieval doesn't dilute across multiple doctors — the chatbot's knowledge base never goes stale when staff update the directory</li>
           <li>Role-based access (patient / staff / admin / owner) as a signed JWT claim, refreshed on token refresh so a role change takes effect on next login</li>
-          <li>605 tests (446 backend + 159 frontend), GitHub Actions CI on every push</li>
+          <li>600+ tests across the backend and frontend, GitHub Actions CI on every push</li>
         </ul>
           </div>
         </details>
@@ -582,7 +582,93 @@
           <li>React Native / Expo app &mdash; bottom-tab navigation, animated charts, day-grouped history, budget ring with a suggested budget, 12 currencies, CSV export</li>
           <li>Forgot/reset password flow &mdash; a SendGrid-emailed one-time code, hashed and single-use server-side, no account enumeration</li>
           <li>Real Android APK built via EAS Build, and a web build on Vercel hitting the same API through a locked-down CORS allowlist</li>
-          <li>Rate limiting on auth and AI routes; 110 backend pytest tests covering auth, ownership isolation, CRUD and the AI paths</li>
+          <li>Rate limiting on auth and AI routes; 110+ backend pytest tests covering auth, ownership isolation, CRUD and the AI paths</li>
+        </ul>
+          </div>
+        </details>
+      </article>
+
+      <article class="project reveal featured" id="agent-hq" data-cat="ai web">
+        <span class="project-no" aria-hidden="true">06</span>
+        <div class="project-top">
+          <div class="project-thumb" aria-hidden="true">
+            <img src="assets/covers/agent-hq-760.webp" srcset="assets/covers/agent-hq-760.webp 760w, assets/covers/agent-hq.webp 1200w" sizes="(max-width: 860px) 560px, 380px" alt="" loading="lazy" width="1200" height="750">
+          </div>
+          <div class="project-body">
+            <div>
+            <span class="featured-badge">★ New</span>
+            <h3>Agent HQ</h3>
+            <p class="project-tagline">A team of AI agents that makes, checks and schedules short videos, with a person approving every post</p>
+          </div>
+            <p class="project-lede">Give it an idea, photos or a raw clip. Each agent does one job: edit, voiceover, captions, quality check or scheduling. A manager agent watches them all, and nothing is published until a person says yes, from the dashboard or on WhatsApp.</p>
+            <div class="project-stack">
+          <span class="tag">Python</span>
+          <span class="tag">Flask</span>
+          <span class="tag">SQLite</span>
+          <span class="tag">Gemini</span>
+          <span class="tag">Ollama</span>
+          <span class="tag">FFmpeg</span>
+          <span class="tag">WhatsApp Cloud API</span>
+          <span class="tag">YouTube Data API</span>
+          <span class="tag">Three.js</span>
+        </div>
+            <div class="try-it">
+              <p class="try-it-title"><span aria-hidden="true">▶</span> How to try it</p>
+              <p class="try-it-body">Watch the recorded demo, or run it on your own computer with the steps in the README.</p>
+              <p class="try-it-note">There is no public live demo because it runs on my own computer and is connected to my channels. The demo uses a made-up cafe, with posting turned off.</p>
+              <button class="demo-open" type="button" data-video="assets/demos/agent-hq.mp4" data-poster="assets/demos/agent-hq.jpg" data-title="Agent HQ" data-tall="0">
+                <img src="assets/demos/agent-hq.jpg" alt="" loading="lazy" width="320" height="200">
+                <span class="demo-play" aria-hidden="true">▶</span>
+                <span class="demo-open-label">Watch the demo</span>
+              </button>
+            </div>
+            <div class="project-actions">
+              <div class="project-links">
+            <a href="https://github.com/DondieGatan/content-agents" target="_blank" rel="noopener" class="btn btn-small btn-primary">Source Code ↗</a>
+          </div>
+            </div>
+          </div>
+        </div>
+
+        <details class="project-more">
+          <summary><span class="when-closed">View details</span><span class="when-open">Hide details</span></summary>
+          <div class="project-more-body">
+            <p class="project-desc">
+          A multi-agent system that takes over the repetitive parts of making short videos. Fourteen
+          small agents each own one step, and the work passes between them: one animates or edits, one
+          records the voiceover, one measures the finished video and sends it back if something is wrong,
+          one writes the titles and captions, and one checks them against the brand's rules. The result
+          waits for a person. After approval it is scheduled and published to YouTube directly and to
+          TikTok through Buffer. I use it to publish to my own channels.
+        </p>
+
+            <div class="project-gallery">
+          <figure>
+            <img src="assets/screenshots/agent-hq/office.webp" alt="Agent HQ home screen with a 3D office where fourteen robot agents wait for work, and tiles showing one video to approve" loading="lazy" width="1440" height="900">
+            <figcaption>The office: each robot is one agent</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/screenshots/agent-hq/workflow.webp" alt="Agent HQ workflow board showing how work passes between the voiceover, video, checking, caption, review, scheduling and posting agents" loading="lazy" width="1440" height="900">
+            <figcaption>Workflow: how work passes between agents</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/screenshots/agent-hq/review.webp" alt="Agent HQ review screen with a finished cartoon video, its YouTube title, description and tags, and its TikTok caption, waiting for approval" loading="lazy" width="1440" height="900">
+            <figcaption>Review: a finished video waiting for approval</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/screenshots/agent-hq/team-room.webp" alt="Agent HQ team room where the agents discuss what to make next and suggest ranked ideas" loading="lazy" width="1440" height="900">
+            <figcaption>Team room: the agents suggest what to make next</figcaption>
+          </figure>
+        </div>
+
+            <ul class="project-features">
+          <li>Human approval on every post: the agents can prepare and suggest, but only a person can approve, from the dashboard or by replying on WhatsApp</li>
+          <li>Automatic quality check that measures each finished video (shape, length, loudness, black openings) and sends it back for a fix, twice at most</li>
+          <li>A manager agent that restarts abandoned work once, pauses a platform that keeps failing and reports late uploads, plus a pre-flight check before each scheduled post</li>
+          <li>Keeps working without Gemini: captions fall back to a small local model in Ollama, then to templates, and voiceovers use a free voice model on the computer</li>
+          <li>YouTube uploads through the official API with OAuth 2.0, TikTok through Buffer, and signed webhooks for other tools</li>
+          <li>Accounts with owner, editor, approver and viewer roles, optional two-factor sign-in, separate workspaces per brand, and encrypted backups</li>
+          <li>600+ automated tests, including ones that run the real FFmpeg on generated clips</li>
         </ul>
           </div>
         </details>

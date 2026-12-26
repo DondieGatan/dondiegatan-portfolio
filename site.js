@@ -289,12 +289,15 @@
   (function initDemo() {
     var dlg = document.getElementById('demoDialog');
     if (!dlg || !dlg.showModal) return;
-    var video = document.getElementById('demoVideo'), title = document.getElementById('demoTitle');
+    var video = document.getElementById('demoVideo'), title = document.getElementById('demoTitle'), hint = dlg.querySelector('.demo-hint');
     var lastBtn = null;
     function openDemo(btn) {
       lastBtn = btn;
       title.textContent = btn.getAttribute('data-title') + ' · demo';
       dlg.classList.toggle('is-tall', btn.getAttribute('data-tall') === '1');
+      var sound = btn.getAttribute('data-sound') === '1';
+      video.muted = !sound;
+      hint.textContent = 'Recorded from the real app. ' + (sound ? 'With sound.' : 'No sound.');
       video.setAttribute('poster', btn.getAttribute('data-poster'));
       video.src = btn.getAttribute('data-video');
       dlg.showModal();
